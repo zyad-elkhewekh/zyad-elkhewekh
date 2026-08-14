@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=zyad-elkhewekh)](https://github.com/stats-organization/github-stats-extended) [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=zyad-elkhewekh&langs_count=4&theme=gruvbox_light)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&langs_count=3&theme=gruvbox_light)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=zyad-elkhewekh)](https://github.com/stats-organization/github-stats-extended) [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=zyad-elkhewekh&langs_count=5&theme=gruvbox_light)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&langs_count=3&theme=gruvbox_light)
 
 <!--
 **zyad-elkhewekh/zyad-elkhewekh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
